@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kahdo Eisen</title>
+  <meta name="description" content="Kahdo Eisen: projects, videos, and what I'm working on.">
+  <link rel="canonical" href="https://kahdo.com/">
+
+  <!-- Link previews (iMessage, Discord, LinkedIn, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kahdo.com/">
+  <meta property="og:title" content="Kahdo Eisen">
+  <meta property="og:description" content="Projects, videos, and what I'm working on.">
+  <!-- <meta property="og:image" content="https://kahdo.com/assets/share.png"> -->
+  <meta name="twitter:card" content="summary">
+
+  <!-- Add assets/favicon.png (the avocado-dude icon) and uncomment: -->
+  <!-- <link rel="icon" href="assets/favicon.png"> -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="/">Kahdo Eisen</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Kahdo Eisen</h1>
+      <!-- EDIT: one line about what you do or care about -->
+      <p class="lede">I make things and post them on YouTube. This is where I keep my projects.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">See my work</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@Avoca-dude" rel="me">YouTube</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <!-- EDIT: 2–3 sentences. What you're into, what you're learning, what you want to do next. -->
+      <p>A few sentences about me go here: what I'm into, what I'm learning right now, and what I want to do next.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <!-- Copy one <article> per project. Add an image with a real description in alt="". -->
+        <article class="card">
+          <h3>Avoca-dude on YouTube</h3>
+          <p>My YouTube channel. <!-- EDIT: what kind of videos, how long you've been making them --></p>
+          <a href="https://www.youtube.com/@Avoca-dude">Watch on YouTube →</a>
+        </article>
+        <article class="card card-empty">
+          <h3>Next project</h3>
+          <p>Something I built, wrote, designed, or organized.</p>
+        </article>
+        <article class="card card-empty">
+          <h3>Another project</h3>
+          <p>What it is, what I did, and what I learned.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <!-- Jobs, volunteering, clubs, teams, awards, classes. Newest first. -->
+      <ul class="timeline">
+        <li>
+          <span class="when">Year</span>
+          <div><strong>Role or activity</strong><p>One line about what you did.</p></div>
+        </li>
+      </ul>
+      <!-- When you have a résumé PDF, put it in assets/ and uncomment: -->
+      <!-- <p><a class="btn" href="assets/resume.pdf">Download résumé (PDF)</a></p> -->
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hi?</p>
+      <p><a class="btn" href="mailto:me@kahdo.com">me@kahdo.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Kahdo Eisen</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
