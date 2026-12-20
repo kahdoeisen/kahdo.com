@@ -51,10 +51,16 @@
       <h2>Projects</h2>
       <div class="cards">
         <!-- Copy one <article> per project. Add an image with a real description in alt="". -->
-        <article class="card">
-          <h3>Avoca-dude on YouTube</h3>
-          <p>Car and gaming videos on my YouTube channel. <!-- EDIT: add how long you've been making them, favorite video --></p>
-          <a href="https://www.youtube.com/@Avoca-dude">Watch on YouTube →</a>
+        <article class="card card-feature">
+          <a class="feature-art" href="https://www.youtube.com/@Avoca-dude" aria-hidden="true" tabindex="-1">
+            <svg viewBox="0 0 24 24" width="56" height="56"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+          </a>
+          <div class="feature-body">
+            <p class="feature-kicker">YouTube · @Avoca-dude</p>
+            <h3>Avoca-dude on YouTube</h3>
+            <p>Car and gaming videos on my YouTube channel. <!-- EDIT: add how long you've been making them, favorite video --></p>
+            <a class="btn" href="https://www.youtube.com/@Avoca-dude">Watch on YouTube</a>
+          </div>
         </article>
         <!-- To add a project, copy this and remove the comment marks:
         <article class="card">
@@ -81,8 +87,6 @@
     </section>
 
     END EXPERIENCE -->
-
-
 
     <section id="contact">
       <h2>Contact</h2>
